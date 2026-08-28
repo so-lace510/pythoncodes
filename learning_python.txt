@@ -1,0 +1,7 @@
+
+    In Python, you can print.
+    In Python you can open a file.
+    In Python, you can calculate.
+    In Python, you can create a dictionary.
+    In Python, you can import.
+    
